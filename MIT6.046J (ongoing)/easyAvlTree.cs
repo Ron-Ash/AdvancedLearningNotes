@@ -196,6 +196,7 @@ public class EasyNode<T,K> : Node<T, EasyNode<T, K>> where T: IComparable<T> {
     public EasyNode(T Value, Func<K,K,T,K> augmentationCompute, K augmentationDefaultValue) : base(Value) {
         this.augmentationDefaultValue = augmentationDefaultValue;
         this.augmentationCompute = augmentationCompute;
+        this.augmentationValue = augmentationDefaultValue;
         this.RecomputeLocal();
     }
 
